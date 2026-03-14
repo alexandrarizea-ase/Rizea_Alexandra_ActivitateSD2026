@@ -1,0 +1,5 @@
+1,4,7000,Corsa,Cristian,J
+2,2,100000,Gallardo,Tiriac,E
+3,4,2000,Golf,Vlad,B 
+4,2,50000,Roadster,Bogdan,S
+5,4,1000,Astra,Alexandra,H
